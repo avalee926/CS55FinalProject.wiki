@@ -1,2 +1,6 @@
 # Home Page for CS55 Final Project
-## [Milestone 1]
+### [Milestone 1 ‐ Research and Project Site](https://github.com/avalee926/CS55FinalProject/wiki/Milestone-1-%E2%80%90-Research-and-Project-Site)
+### Milestone 2 (Coming Soon)
+### Milestone 3 (Coming Soon)
+### Milestone 4 (Coming Soon)
+### 
