@@ -8,4 +8,4 @@ This project focuses on the Automation of Security Functions with Lambda. AWS La
 - **AWS IAM:** Managing access and permissions required for Lambda functions.
 - **AWS SNS:** Sending notifications and alerts.
 
-## References
+## [References for Milestone 1](https://github.com/avalee926/CS55FinalProject/wiki/References#milestone-1)
