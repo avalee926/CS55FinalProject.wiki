@@ -3,4 +3,4 @@
 ### Milestone 2 (Coming Soon)
 ### Milestone 3 (Coming Soon)
 ### Milestone 4 (Coming Soon)
-### 
+### [References](https://github.com/avalee926/CS55FinalProject/wiki/References)
