@@ -4,6 +4,7 @@
 ![Diagram](https://drive.google.com/file/d/1h_69BSzMgg5_uKnCzagvu3VWtMQwqEkI/view)
 
 # System Deployment Plan
+
 1. Create the VPC and Subnets
 1.1. Create a Virtual Private Cloud (VPC)
 
