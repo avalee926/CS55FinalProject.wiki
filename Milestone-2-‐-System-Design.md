@@ -4,9 +4,8 @@
 ![Diagram](https://drive.google.com/file/d/1h_69BSzMgg5_uKnCzagvu3VWtMQwqEkI/view)
 
 # System Deployment Plan
-
 1. Create the VPC and Subnets
-1.1. Create a VPC
+1.1. Create a Virtual Private Cloud (VPC)
 
 Navigate to the VPC Dashboard in AWS.
 Create a new VPC named "Organization Cloud Environment".
@@ -78,3 +77,10 @@ Trigger the Lambda functions using CloudWatch logs and metrics to ensure they ar
 5.3. Confirm SNS Notifications
 
 Ensure that SNS sends notifications when security events are detected and processed by the Lambda functions.
+6. Final Review and Documentation
+6.1. Review Configurations
+
+Double-check all security group rules, IAM roles, and VPC settings to ensure the environment is secure.
+6.2. Document Configuration Details
+
+Document all configurations, including subnet IP ranges, security group rules, and IAM roles, for future reference and troubleshooting.
