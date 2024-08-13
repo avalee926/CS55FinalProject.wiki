@@ -6,6 +6,7 @@
 # System Deployment Plan
 
 1. Create the VPC and Subnets
+
 1.1. Create a Virtual Private Cloud (VPC)
 
 Navigate to the VPC Dashboard in AWS.
