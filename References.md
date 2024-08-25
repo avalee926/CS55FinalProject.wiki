@@ -7,11 +7,10 @@
 4. [AWS IAM Documentation](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html)
 5. [AWS SNS Documentation](https://docs.aws.amazon.com/sns/latest/dg/welcome.html)
 ## Milestone 3-4:
-- AWS Lambda Documentation: [https://docs.aws.amazon.com/lambda/latest/dg/welcome.html](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html)
-- AWS SNS Documentation: [https://docs.aws.amazon.com/sns/latest/dg/welcome.html](https://docs.aws.amazon.com/sns/latest/dg/welcome.html)
-- Apache Rate Limiting Module: [https://httpd.apache.org/docs/2.4/mod/mod_ratelimit.html](https://httpd.apache.org/docs/2.4/mod/mod_ratelimit.html)
-- Bootstrap Documentation: [https://getbootstrap.com/](https://getbootstrap.com/)
-- Composer: [https://getcomposer.org/](https://getcomposer.org/)
+1. AWS SNS Documentation: [https://docs.aws.amazon.com/sns/latest/dg/welcome.html](https://docs.aws.amazon.com/sns/latest/dg/welcome.html)
+2. Apache Rate Limiting Module: [https://httpd.apache.org/docs/2.4/mod/mod_ratelimit.html](https://httpd.apache.org/docs/2.4/mod/mod_ratelimit.html)
+3. Bootstrap Documentation: [https://getbootstrap.com/](https://getbootstrap.com/)
+4. Composer: [https://getcomposer.org/](https://getcomposer.org/)
 
 
 
