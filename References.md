@@ -6,6 +6,8 @@
 3. [AWS CloudWatch Documentation](https://docs.aws.amazon.com/cloudwatch/)
 4. [AWS IAM Documentation](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html)
 5. [AWS SNS Documentation](https://docs.aws.amazon.com/sns/latest/dg/welcome.html)
+## Milestone 3-4:
+
 ### Other References
 1. [Serverless Security Best Practices](https://www.serverless.com/aws-lambda)
 2. [Security Automation in AWS](https://medium.com/@cloud_tips/security-automation-in-aws-22e45aa8aa56)
