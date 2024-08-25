@@ -363,6 +363,7 @@ This project got me familiar with some important AWS basics and allowed me to pr
 Looking ahead, I plan to explore additional security features such as implementing HTTPS to secure data in transit and adding two-factor authentication (2FA) to further enhance the login process. These enhancements would add more layers of security and further protect the system from unauthorized access.
 
 ## Citations and References
+View The Full Reference Section in the `References` tab.
 
 - AWS Lambda Documentation: [https://docs.aws.amazon.com/lambda/latest/dg/welcome.html](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html)
 - AWS SNS Documentation: [https://docs.aws.amazon.com/sns/latest/dg/welcome.html](https://docs.aws.amazon.com/sns/latest/dg/welcome.html)
